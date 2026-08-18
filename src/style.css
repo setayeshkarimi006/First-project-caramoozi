@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    background: linear-gradient( -105deg, #8e44ad, #27ae60);
+    min-height: 100vh;
+    margin: 0; 
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-end; 
+    justify-content: flex-start; 
+    padding: 20px; 
+    box-sizing: border-box;
+  font-family: "Noto Nastaliq Urdu",sans-serif;
+}
+.glass-card {
+  width: 1290px;
+  padding: 40px 50px;
+   margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+  color: #fdfcfc;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(62, 62, 62, 0.35);
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.box1{
+    display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;         
+}
+.profile{
+  width: 180px;
+  height: 180px;
+  border-radius: 20%;
+  object-fit: cover;
+  border: 3px solid rgba(0, 0, 0, 0.5);
+  margin-bottom: 15px;
+margin-left:50px ;
+
+}
+h1 {
+    color: antiquewhite;
+    margin: 0; 
+    font-size: 40px; 
+    margin-bottom: 10px;
+}
+h2{
+    color: antiquewhite; 
+    margin-top:20px ;
+    font-size: 25px; 
+    margin-bottom: 10px;
+}
+h3{
+    color: antiquewhite; 
+    margin-top:35px ;
+    font-size: 25px; 
+    margin-bottom: 10px;
+}
+.goal{
+    color: rgb(7, 7, 7);
+    font-size: 50px;
+    margin-right:8px;
+}
+.tables-container {   
+  flex-direction: row;
+  align-items: flex-start;
+  direction: rtl;
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+  display: flex;
+  gap: 50px;
+}
+.goals-table,
+.tools-table {
+  width: 50%;
+  display: 1;
+  color: rgb(0, 0, 0);
+  margin-top: 30px;
+}
+.goals-table table,
+.tools-table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+}
+.goals-table th,
+.goals-table td,
+.tools-table th,
+.tools-table td {
+  padding: 12px;
+}
+.goals-table th,
+.tools-table th {
+  border-bottom: 2px solid black;
+}
+.goals-table tr,
+.tools-table tr {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+.box4{
+    font-size: 50px;
+}
+.goals-table tbody tr {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+}
+.goals-table th:first-child,
+.goals-table td:first-child {
+  width: 30%;
+}
+
